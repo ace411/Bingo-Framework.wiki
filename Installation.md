@@ -1,4 +1,4 @@
-# Welcome to the Bingo-Framework wiki!
+# Installation
 
 Before you use the Bingo Framework, you should be in a position to install the software on your platform of preference.
 Your server should have the following requirements:
