@@ -45,7 +45,7 @@ class Posts
 		");
 		$connect->executeQuery();
 		$posts = $connect->resultSet();
-		$posts = $connect->printJson($posts);
+		$posts = $connect->printJson($posts); //optional
 		return $posts;
 	}
 
@@ -58,7 +58,7 @@ class Posts
 		");
 		$connect->executeQuery();
 		$authors = $connect->resultSet();
-		$authors = $connect->printJson($posts);
+		$authors = $connect->printJson($posts); //optional
 		return $authors;
 	}
 
