@@ -14,7 +14,7 @@
 
 ###The App folder
 
-Contains the [Models](https://github.com/ace411/Bingo-Framework/wiki/Models), [Views](https://github.com/ace411/Bingo-Framework/wiki/Views), and Controllers for the framework. The Models allow for interaction with the database; the Views are the template files conveyed to the user, and the Controllers are a conduit. The files in this directory determine the nature of your application and are therefore customizable.
+Contains the [Models](https://github.com/ace411/Bingo-Framework/wiki/Models), [Views](https://github.com/ace411/Bingo-Framework/wiki/Views), and [Controllers](https://github.com/ace411/Bingo-Framework/wiki/Controllers) for the framework. The Models allow for interaction with the database; the Views are the template files conveyed to the user, and the Controllers are a conduit. The files in this directory determine the nature of your application and are therefore customizable.
 
 ###The Core folder
 
